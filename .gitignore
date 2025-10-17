@@ -1,0 +1,19 @@
+# .gitignore
+
+# Ignora pastas de ambiente virtual Python
+.venv/
+venv/
+env/
+__pycache__/
+
+# Ignora arquivos de dados grandes ou de cache
+*.csv # Se você não quer versionar a base de dados em csv
+*.xlsx
+data/clientes/*.json # Ignora os arquivos de matrizes de clientes (dados sensíveis)
+!data/alimentos_base.csv # Mantém o arquivo base se ele for essencial para o projeto
+
+# Ignora cache do Python e do Streamlit
+.ipynb_checkpoints
+.DS_Store
+*.pyc
+.streamlit/

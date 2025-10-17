@@ -1,0 +1,142 @@
+[
+  {
+    "chave":"frango",
+    "Alimento":"Frango (peito cozido)",
+    "Categoria":"Proteína",
+    "Proteína (g\/100g)":"30",
+    "Grama":0
+  },
+  {
+    "chave":"peixe",
+    "Alimento":"Peixe (cozido)",
+    "Categoria":"Proteína",
+    "Proteína (g\/100g)":"20",
+    "Grama":0
+  },
+  {
+    "chave":"patinho",
+    "Alimento":"Patinho (cozido)",
+    "Categoria":"Proteína",
+    "Proteína (g\/100g)":"26",
+    "Grama":0
+  },
+  {
+    "chave":"ovos",
+    "Alimento":"Ovos (cozidos)",
+    "Categoria":"Proteína",
+    "Proteína (g\/100g)":"13",
+    "Grama":150
+  },
+  {
+    "chave":"whey",
+    "Alimento":"Whey protein (pó)",
+    "Categoria":"Proteína",
+    "Proteína (g\/100g)":"80",
+    "Grama":0
+  },
+  {
+    "chave":"arroz branco",
+    "Alimento":"Arroz branco (cozido)",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"2,5",
+    "Grama":0
+  },
+  {
+    "chave":"macarrao",
+    "Alimento":"Macarrão (cozido)",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"5",
+    "Grama":0
+  },
+  {
+    "chave":"macaxeira",
+    "Alimento":"Macaxeira (aipim cozido)",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"1",
+    "Grama":0
+  },
+  {
+    "chave":"inhame",
+    "Alimento":"Inhame (cozido)",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"1,5",
+    "Grama":0
+  },
+  {
+    "chave":"cuscuz",
+    "Alimento":"Cuscuz de milho",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"4",
+    "Grama":150
+  },
+  {
+    "chave":"tapioca",
+    "Alimento":"Tapioca (pronta)",
+    "Categoria":"Carboidrato",
+    "Proteína (g\/100g)":"0,2",
+    "Grama":0
+  },
+  {
+    "chave":"brocolis",
+    "Alimento":"Brócolis (cozido)",
+    "Categoria":"Guarnição",
+    "Proteína (g\/100g)":"3",
+    "Grama":0
+  },
+  {
+    "chave":"cenoura",
+    "Alimento":"Cenoura (cozida)",
+    "Categoria":"Guarnição",
+    "Proteína (g\/100g)":"1",
+    "Grama":0
+  },
+  {
+    "chave":"ervilha",
+    "Alimento":"Ervilha (cozida)",
+    "Categoria":"Guarnição",
+    "Proteína (g\/100g)":"5",
+    "Grama":0
+  },
+  {
+    "chave":"salada",
+    "Alimento":"Salada de frutas",
+    "Categoria":"Guarnição",
+    "Proteína (g\/100g)":"0,7",
+    "Grama":150
+  },
+  {
+    "chave":"banana",
+    "Alimento":"Banana",
+    "Categoria":"Guarnição",
+    "Proteína (g\/100g)":"1",
+    "Grama":0
+  },
+  {
+    "chave":"alface",
+    "Alimento":"Alface",
+    "Categoria":"Salada",
+    "Proteína (g\/100g)":"1,3",
+    "Grama":0
+  },
+  {
+    "chave":"tomate",
+    "Alimento":"Tomate",
+    "Categoria":"Salada",
+    "Proteína (g\/100g)":"1",
+    "Grama":0
+  },
+  {
+    "chave":"cebola",
+    "Alimento":"Cebola",
+    "Categoria":"Salada",
+    "Proteína (g\/100g)":"1",
+    "Grama":0
+  },
+  {
+    "chave":"pepino",
+    "Alimento":"Pepino",
+    "Categoria":"Salada",
+    "Proteína (g\/100g)":"0,7",
+    "Grama":0
+  }
+]

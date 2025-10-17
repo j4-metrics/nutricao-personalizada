@@ -1,0 +1,21 @@
+chave;Alimento;Proteína (g/100g);Categoria
+frango;Frango (peito cozido);30;Proteína
+peixe;Peixe (cozido);20;Proteína
+patinho;Patinho (cozido);26;Proteína
+ovos;Ovos (cozidos);13;Proteína
+whey;Whey protein (pó);80;Proteína
+arroz branco;Arroz branco (cozido);2,5;Carboidrato
+macarrao;Macarrão (cozido);5;Carboidrato
+macaxeira;Macaxeira (aipim cozido);1;Carboidrato
+inhame;Inhame (cozido);1,5;Carboidrato
+cuscuz;Cuscuz de milho;4;Carboidrato
+tapioca;Tapioca (pronta);0,2;Carboidrato
+brocolis;Brócolis (cozido);3;Guarnição
+cenoura;Cenoura (cozida);1;Guarnição
+ervilha;Ervilha (cozida);5;Guarnição
+salada;Salada de frutas;0,7;Guarnição
+banana;Banana;1;Guarnição
+alface;Alface;1,3;Salada
+tomate;Tomate;1;Salada
+cebola;Cebola;1;Salada
+pepino;Pepino;0,7;Salada
